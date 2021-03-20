@@ -11,7 +11,7 @@ You can set variety of frame element load:
 * Trapezoidal load partially distributed along the span of the element.
 
 Load direction follows  the local and global direction of the local axes of the member
-![](https://user-images.githubusercontent.com/21183259/110838377-0d5ab900-82ab-11eb-838c-655865ae767b.png)
+![Loads - Global Local](https://user-images.githubusercontent.com/21183259/111884031-89e64980-89c7-11eb-9c16-b93fd45619ba.png)
 
 ## 2. Spring Elements
 Spring elements is a linear element that can be:
